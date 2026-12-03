@@ -8,13 +8,12 @@ pipeline {
         }
         stage('Test') {
             steps {
-                echo 'Étape Test : échec volontaire...'
-                sh 'exit 1'
+                echo 'Étape Test : OK !'
             }
         }
         stage('Deploy') {
             steps {
-                echo 'Étape Deploy...'
+                echo 'Étape Deploy : OK !'
             }
         }
     }
